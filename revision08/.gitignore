@@ -1,0 +1,7 @@
+/Code/models/
+/Raw/
+/Figures/
+/training/*/models/
+*.so
+__pycache__/
+*.pyc

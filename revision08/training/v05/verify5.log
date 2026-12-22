@@ -1,0 +1,17 @@
+22 nominal original MaxWeight 150 decisions matched
+22 nominal V04 gate 0,1,4 passed
+22 mixed_stress original MaxWeight 150 decisions matched
+22 mixed_stress V04 gate 0,1,4 passed
+23 nominal original MaxWeight 150 decisions matched
+23 nominal V04 gate 0,1,4 passed
+23 mixed_stress original MaxWeight 150 decisions matched
+23 mixed_stress V04 gate 0,1,4 passed
+24 nominal original MaxWeight 150 decisions matched
+24 nominal V04 gate 0,1,4 passed
+24 mixed_stress original MaxWeight 150 decisions matched
+24 mixed_stress V04 gate 0,1,4 passed
+StandardQNet greedy mask passed
+DuelingQNet greedy mask passed
+dispatch and active profile passed 8
+dispatch and active profile passed 9
+dispatch and active profile passed 13

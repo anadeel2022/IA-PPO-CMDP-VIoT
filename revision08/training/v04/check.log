@@ -1,0 +1,23 @@
+0 mixed_stress passed
+0 admission_pressure passed
+1 mixed_stress passed
+1 admission_pressure passed
+2 mixed_stress passed
+2 admission_pressure passed
+fixed profile check passed
+t05 profile check passed
+t30 profile check passed
+instant profile check passed
+t10 profile check passed
+held profile check passed
+open profile check passed
+w25 profile check passed
+full profile check passed
+w90 profile check passed
+fixed_on profile check passed
+plain_on profile check passed
+blind profile check passed
+plain profile check passed
+never profile check passed
+w10 profile check passed
+zero profile check passed

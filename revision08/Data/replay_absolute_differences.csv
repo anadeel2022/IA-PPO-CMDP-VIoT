@@ -1,0 +1,1945 @@
+mode,seed,scenario,k,V,completion,Mbps,tail,timely
+DQN,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,102,congestion_burst,2,0.00017943612811249787,0.0002617801047120061,0.001566081276017428,0.0,0.0001745200698081012
+DQN,102,mixed_stress,0,8.518302180680198e-05,0.00031152647975074554,0.0009567833548427274,0.0,0.0
+DQN,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,104,mixed_stress,0,6.951960076960473e-05,0.00033670033670030186,0.0018943052176303432,0.0,0.0
+DQN,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,106,congestion_burst,1,0.0,8.726003490411305e-05,0.0004480060278253539,0.0,0.0
+DQN,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,108,mixed_stress,1,0.0,0.0,8.541102501746778e-05,0.0,0.0
+DQN,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,110,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+DQN,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,110,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+DQN,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,112,mixed_stress,1,0.0002441454277709032,0.0006108202443280142,0.00283870739912917,0.0,0.0002617801047120963
+DQN,112,mixed_stress,2,0.00012567097552448891,0.00022727272727274261,0.0008716976138312127,0.0,0.0
+DQN,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,113,congestion_burst,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+DQN,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,114,mixed_stress,0,1.898871527779289e-05,6.944444444456632e-05,1.6252056767029899e-06,0.0,0.0
+DQN,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,115,mixed_stress,0,0.0,0.0,0.0003537396221058309,0.0,8.250825082509877e-05
+DQN,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,117,congestion_burst,0,4.5553935860000866e-05,0.0005102040816326037,0.0028071826752928963,0.0,0.0001700680272107985
+DQN,117,congestion_burst,1,0.0,0.0,9.22366405329278e-05,0.0,0.0
+DQN,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,117,mixed_stress,2,7.412898443290294e-05,0.00023923444976081676,0.0011290922168636364,0.0,0.0
+DQN,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,118,nominal,1,0.0032709339774557034,0.00013020833333332593,0.0004544276020288507,0.0,0.000911458333333337
+DQN,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,119,mixed_stress,1,7.352995242609905e-05,0.0003044140030440956,0.0013167693219506837,0.0,0.0
+DQN,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQN,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,123,nominal,1,0.00702050299532575,0.0009732360097322035,0.0036450310249471762,0.0,0.0012165450121655041
+DQN,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQN,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQN,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQN,124,congestion_burst,2,0.00014755197853788538,0.00047619047619074095,0.002962867741443276,0.0,9.523809523809962e-05
+DQN,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQN,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQN,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQN,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQN,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQN,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,102,nominal,0,0.00017027113361478552,0.00023148148148149916,0.0012795525371829264,0.0,0.0
+DQNP-inspired,102,nominal,1,0.0001946875130077741,0.0,0.0005394509230132183,0.0,0.0
+DQNP-inspired,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,nominal,0,1.6825026189506986e-05,0.0,0.00035167929974111445,0.0,0.0
+DQNP-inspired,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,congestion_burst,2,0.00019381607608820461,0.00018832391713746732,0.0017140660797450025,0.001973534818563938,0.0
+DQNP-inspired,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,mixed_stress,1,0.0010177144138727168,0.00015873015873019147,0.0006585573355439855,0.0,7.936507936510961e-05
+DQNP-inspired,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,congestion_burst,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+DQNP-inspired,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,mixed_stress,1,0.0,0.0,2.220446049250313e-16,0.0,0.0
+DQNP-inspired,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+DQNP-inspired,124,nominal,2,0.00014909613578700798,0.0003003003003002602,0.0007091677486819048,0.0,0.0
+Dueling DDQN,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+Dueling DDQN,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+Dueling DDQN,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,113,nominal,1,0.0,0.0,0.0,4.440892098500626e-16,0.0
+Dueling DDQN,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,mixed_stress,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+Dueling DDQN,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,mixed_stress,0,0.0,0.0,3.520263193923512e-05,0.0,0.0
+Dueling DDQN,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,congestion_burst,2,0.0003601324593671129,0.0006802721088436936,0.0023563151601133647,0.0,0.0002551020408162949
+Dueling DDQN,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+Dueling DDQN,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,congestion_burst,0,0.0,0.0,0.0004994631797696769,0.0,0.0
+Dueling DDQN,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+Dueling DDQN,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,112,nominal,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,congestion_burst,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,mixed_stress,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,congestion_burst,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+IA-PPO-CMDP,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+IA-PPO-CMDP,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,mixed_stress,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,congestion_burst,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,119,congestion_burst,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+MaxWeight,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+MaxWeight,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,congestion_burst,2,0.0,0.0,8.881784197001252e-16,0.0,0.0
+NA-ORL-inspired,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,mixed_stress,2,1.3761391544075963e-06,0.0,1.7412929103510777e-05,0.0,0.0
+NA-ORL-inspired,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,105,nominal,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+NA-ORL-inspired,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,congestion_burst,2,0.0,0.0,8.881784197001252e-16,0.0,0.0
+NA-ORL-inspired,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,116,nominal,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+NA-ORL-inspired,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,congestion_burst,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+NA-ORL-inspired,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+NA-ORL-inspired,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,103,mixed_stress,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,106,congestion_burst,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,108,mixed_stress,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,114,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,117,nominal,0,9.135338423150313e-05,0.0,5.309688763466269e-05,0.0,0.0
+PPO,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,122,congestion_burst,1,0.0,0.0,8.881784197001252e-16,0.0,0.0
+PPO,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,mixed_stress,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,104,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,congestion_burst,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,mixed_stress,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,117,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,congestion_burst,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-CMDP,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-CMDP,124,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,101,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,102,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,103,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,104,nominal,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,105,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,105,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,106,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,107,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,108,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,109,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,110,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,mixed_stress,2,0.0,0.0,8.881784197001252e-16,0.0,0.0
+PPO-Lagrangian,111,nominal,0,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,111,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,111,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,mixed_stress,1,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,112,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,112,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,113,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,114,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,115,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,116,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,mixed_stress,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,117,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,117,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,congestion_burst,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,118,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,118,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,119,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,120,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,121,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,mixed_stress,2,0.0,0.0,4.440892098500626e-16,0.0,0.0
+PPO-Lagrangian,122,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,122,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,123,nominal,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,congestion_burst,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,congestion_burst,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,congestion_burst,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,mixed_stress,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,mixed_stress,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,mixed_stress,2,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,nominal,0,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,nominal,1,0.0,0.0,0.0,0.0,0.0
+PPO-Lagrangian,124,nominal,2,0.0,0.0,0.0,0.0,0.0

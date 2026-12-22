@@ -1,0 +1,35 @@
+01 | System model and control flow
+IA-PPO-CMDP for request scheduling at a roadside unit. The policy combines 45 observed features and 15 intent features. The actor and value heads share two 128-unit ReLU layers. Physical and admission masks restrict the 20 candidate–mode choices before sampling. Deadlines are nominal class values. Dashed arrows show conditioning, state feedback and learning signals.
+Remove the shield-penalty arrow and text from the submitted diagram. The active intent supplies rejection targets to the shield. Training uses recent risk and excess above the rolling mean in the upper tail. The numerical seed count belongs in the experimental protocol. The accompanying Figure_1_edits.txt lists every change and arrow direction.
+
+02 | Nine-policy static benchmark
+Static performance across three intents and three traffic patterns. Bars average the nine equally weighted contexts for each of 24 seeds. Each cell contains 60 episodes of 300 one-millisecond slots. Whiskers give marginal 95% seed-bootstrap intervals. CVaR₉₅ averages episode scores at or above the within-cell empirical 95th percentile.
+IA-PPO-CMDP had the highest sample means for completion, timely completion and throughput. PPO-CMDP recorded the lowest mean weighted violation and tail risk. A paired comparison is needed to assess differences. Retain the submitted MaxWeight name and identify both added methods as literature-inspired adaptations.
+
+03 | Context-wise weighted violation
+Mean weighted violation for the same policies, seeds and episodes as Figure 2. Each intent includes nominal traffic, a congestion burst and mixed stress. Bold values identify column minima using unrounded means.
+IA-PPO-CMDP achieved the lowest observed mean under latency-critical intent in all three traffic patterns (0.056, 0.124 and 0.199). Other policies led under balanced and reliability-first intent. These context rankings are descriptive.
+
+04 | Admission shield under pressure
+The same frozen IA-PPO-CMDP actor faces five rejection rules under admission pressure. Results average all three intents. Each 300-slot episode has 350 more slots without arrivals. Completion, blocking and violation are assessed after follow-up. Throughput and utilization in the score use the active window. Whiskers show 95% seed-bootstrap intervals.
+Full versus open rejection raised eventual completion from 90.96% to 98.43%, a gain of 7.47 percentage points (paired 95% interval 4.21 to 11.26). On-time completion rose by 0.72 points (0.29 to 1.24). Never rejecting achieved 100% eventual completion and 27.85% on-time completion, compared with 26.30% on time for the full shield. The shield comparison depends on the chosen control.
+
+05 | Online intent switching
+Frozen policies switch from balanced intent at the midpoint of 300 slots. Reliability-first uses congestion bursts, emergency surges and mixed stress. Latency-critical uses congestion bursts and mixed stress. Panels show mean post-switch local violation, L₁ change in scheduling-mode frequencies and time to enter a policy-specific settling band. Whiskers show 95% seed-bootstrap intervals.
+IA-PPO-CMDP took 6.37 and 15.27 steps on average for the two transitions. Mode shifts were 0.206 and 0.201. A larger shift indicates more change in actions. Settling is measured against each policy’s own terminal behavior, so a shorter time alone does not establish better service.
+
+06 | Terminal follow-up
+The 300-slot IA-PPO-CMDP trajectories in Figure 2 continue for 350 slots without arrivals. Thin lines connect each seed’s mean over the nine contexts. The heavy line connects the 24-seed means. All rates use the original arrivals as the denominator.
+Completion rose from 73.15% to 98.91%. The unfinished share fell from 25.78% to approximately 0.012%. Deadline exposure rose from 74.86% to 78.99% as additional pending requests reached their deadlines. Eventual completion and timely service therefore answer different questions.
+
+07 | Individual training components
+Each dot is a paired difference in mean weighted violation on the Figure 2 evaluation streams. Diamonds show means with paired 95% bootstrap intervals. Negative values favor enabling the component. Holm correction covers three sign-flip tests.
+Compare the full policy with the intent-blind policy for the first row. For memory, compare a 45-slot mean with instantaneous risk, with the tail coefficient set to zero in both. For the tail penalty, compare coefficients 0.18 and zero with memory fixed. All three intervals include zero. The evidence cannot isolate an individual benefit at this precision.
+
+08 | Vehicle density and channel sensitivity
+IA-PPO-CMDP under balanced intent. The upper panels compare fixed per-vehicle arrival rates with rates multiplied by 24/N. Device completion is the 10th percentile across devices with arrivals, estimated within each seed. Lower panels compare 24 vehicles under nominal and impaired radio conditions. Whiskers show 95% seed-bootstrap intervals.
+At fixed per-vehicle rates, completion fell from 96.90% at 12 vehicles to 52.97% at 48. Halving the rate at 48 vehicles raised it to 86.89%, still 2.48 percentage points below the 24-vehicle reference. Impairment reduced completion from 89.38% to 81.55% (paired change −7.83 points, 95% interval −8.72 to −6.90). The scaled rates approximately control aggregate offered load.
+
+S1 | Sustained-load sensitivity
+Four policies use balanced intent, 24 matched seeds and 60 episodes per condition. This supplementary experiment extends the active window to 1,500 slots with persistent conditions and 350 slots without new arrivals. Growth measures the change in pending requests between slots 300 and 1,500 divided by 1.2 seconds. Whiskers show 95% seed-bootstrap intervals.
+IA-PPO-CMDP achieved the highest mean completion at the active cutoff among these four policies. Under persistent admission pressure and mixed stress, DQNP-inspired delivered 6.30% and 2.11% on time, compared with 4.81% and 1.09% for IA-PPO-CMDP. Growing queues preclude a general stability claim. Keep these longer runs separate from the 300-slot benchmark.

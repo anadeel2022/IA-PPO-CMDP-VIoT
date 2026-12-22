@@ -1,5 +1,17 @@
 # IA-PPO-CMDP-VIoT
 
+## December 2026 manuscript revision: Evaluation 08
+
+The latest reproducibility materials are in [`revision08/`](revision08/README.md). They include the 24-seed nine-policy benchmark, additional literature-inspired comparators, component ablations, same-checkpoint rejection-rule analysis, terminal follow-up, density/channel sensitivity and sustained-load experiments. All results use frozen checkpoints; the original Version 04/05 training protocols and checkpoint families are documented separately.
+
+The directory includes the evaluation source, numerical outputs, independently checksummed archives of the inference weights and raw episodes, and instructions for reproducing the results. Start with [Revision 08 reproduction instructions](revision08/README.md).
+
+The original five-seed submission is preserved below and its files have not been replaced. Its target-journal and configuration statements reflect that historical submission, not the revised manuscript. The repository is public; no new license or reuse permission is implied by this revision.
+
+---
+
+## Original submission (historical)
+
 Code and reproducibility package for the manuscript:
 
 **Intent-Aware Risk-Constrained Reinforcement Learning for Request-Level Service Scheduling in RSU-Assisted Vehicular IoT**

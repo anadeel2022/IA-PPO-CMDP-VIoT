@@ -1,0 +1,20 @@
+Figure 1 | Edits against the submitted system model
+Keep the original layout, symbol colors, IA-PPO-CMDP name and five scheduling modes. The supplied Figure 1 incorporates these edits.
+
+Environment (top left)
+Change “24 vehicles” to “24 vehicles (nominal)”. In the caption, identify N = 12 and 48 as sensitivity tests. Keep the three 1-MHz channels and 1-ms slots. The 20, 100 and 250 ms deadlines are class reference values. The simulator perturbs device parameters, so describe the deadlines as nominal.
+
+Candidate selection and actor (top center and right)
+Change “Up to 4 request candidates” to “Up to 4 vehicle queues”. Each candidate is a vehicle queue, and admission eligibility concerns its head request. The four ranking rules use urgency, normalized head age, priority-weighted age/backlog/channel score and fairness/channel score. Deduplicate and fill vacant positions by urgency.
+Keep 45 state features + 15 intent features = 60 inputs. Show a shared network with two 128-unit ReLU layers, a 20-logit PPO actor head and a scalar value head used in training. Do not draw two separate pairs of hidden layers. The 20 indices encode 4 positions × 5 modes.
+
+Admission path (bottom, right to left)
+Rename “Deployment Admission Shield” to “Admission Shield”. The full policy uses the mask while learning and during evaluation. Replace the redirect wording with “Mask invalid rejections before sampling”. The active blocking and service-success targets feed the shield. Draw a dashed left-pointing input from a label bearing those targets to the right edge of the shield. This label represents the active intent at the top. If drawing a continuous connector, start at service targets, route outside the blocks and terminate at the shield. Use either representation once.
+Keep the six conditions. Rejection requires an unadmitted best-effort head, age/deadline below 0.70, nonempty queue fraction at least 0.35, projected blocking at most its target and projected success ceiling at least its minimum. Physical constraints are shared. Available actions differ across policies. Label the final decision “Sample from feasible actions”.
+
+Training feedback (middle row)
+Delete “− shield-intervention penalty” AND the dashed line leading from the shield into the compiled training signal. No such additive term occurs in the full checkpoint training loss or reward. Keep the dashed training reward arrow from the compiled signal up into the learning network. The current slot risk is z = 0.55ν + 0.45ω, where ν is the local violation and ω is intent-specific outcome pressure. Use the most recent 45 scores, or all available scores initially. Let μ be their mean and e be the mean at or above their empirical 90th percentile minus μ.
+The service-risk term is 0.45ν + 0.40ω + 0.15μ. The training reward is the environment base reward minus 0.30 times this term minus 0.18e plus a conditional throughput bonus. The bonus is 0.012 tanh(slot throughput / throughput floor) when the blocking, interruption and exposure targets are met. The final training reward is clipped to [−2, 2]. CVaR95 is an evaluation statistic. Keep it outside this training path.
+
+Other connections
+Read the upper path from the environment to the observed state, candidate generator, policy state and actor. The active intent vector enters the policy state from above. The actor scores go down to physical feasibility, then left through admission masking and action sampling, then back to the environment. Outcomes enter the risk compiler from the left. The observed next state returns upward. The active intent supplies targets and weights to the compiler. The middle path summarizes training computations, including direct dependence on the current risk and base reward. Baselines, test seed counts and performance values belong in experimental reporting.
