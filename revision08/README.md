@@ -58,3 +58,7 @@ Within each seed, average episodes and weight contexts equally. The CVaR95 estim
 ## Interpretation
 
 The proposed method has the highest observed static completion, timely completion and throughput in the nine-policy benchmark; PPO-CMDP achieves the lowest average and upper-tail violation. The two literature-inspired dispatch policies are adaptations under the shared simulator, not exact reproductions of published numerical results. Component ablations do not establish isolated significant benefits. The full admission shield improves completion compared with open rejection in the specified same-checkpoint test, while a no-rejection rule gives better completion there. The synthetic evaluation does not establish real-world latency, universal superiority, or long-run queue stability.
+
+## Separate historical CPU timing experiment (Version 02)
+
+The revised manuscript's implementation-cost experiment is documented in [timing/README.md](timing/README.md). The [verified archive](timing/CAEE_Timing_Evidence_V02.zip) includes original decision-level timing data, historical sources and a summary verification script. It is distinct from the Version 08 service-outcome evaluation and uses the original five seeds.
