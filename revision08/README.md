@@ -1,6 +1,6 @@
-# IA-PPO-CMDP | Revision 08 reproducibility
+# Reproducing the IA-PPO-CMDP results
 
-This directory contains the expanded simulation evaluation associated with the revised manuscript, **Intent-Aware Risk-Constrained Reinforcement Learning for Request-Level Service Scheduling in Roadside-Unit-Assisted Vehicular Internet of Things**. The original repository files remain available for reproducing the original submission. Revision 08 refers to a frozen-policy evaluation, not a new model-training campaign.
+The evaluation uses frozen policies. You can reproduce the reported results without retraining.
 
 ## Reproduce the revised numerical results
 
@@ -35,17 +35,17 @@ The full evaluation is computationally intensive. The compiled backend runs on C
 | Data/ | Cell and seed aggregates, contrasts, context table, numerical replay audit |
 | archives/models_*.zip | All 264 float32 inference arrays: 11 trained variants for 24 seeds |
 | archives/raw_*.zip | All 624 evaluation jobs (CSV means and NPZ episode arrays) |
-| archives/evaluation_figures.zip | Revision 08 generated result figures (2–8 and S1), and historical system source |
+| archives/evaluation_figures.zip | Result figures (2–8 and S1), and historical system source |
 | training/v04/, training/v05/ | Earlier training sources, protocol, selection and statistical tables |
-| archives/v04_training_*.zip, archives/v05_training_*.zip | Original PyTorch states and training histories for the checkpoint families used by Revision 08 |
+| archives/v04_training_*.zip, archives/v05_training_*.zip | Original PyTorch states and training histories for the evaluated policies |
 
-Training scripts have their own historical dependencies and instructions. The included training states cover the Revision 08 families; older exploratory runs and excluded pilot archives are not fully mirrored here. To rerun earlier campaigns, follow their protocol in a fresh working copy. Exact stochastic retraining may vary across platforms. Only load trusted PyTorch checkpoint files. Revision 08 evaluation uses NumPy arrays rather than PyTorch deserialization.
+For retraining, follow the instructions in each training directory in a fresh working copy. The archives cover the evaluated policies. Some exploratory runs and excluded pilots are omitted. Training results may vary across platforms. Load only trusted PyTorch checkpoints. The evaluation uses NumPy arrays.
 
 ## Evaluation design
 
 Scope and counts
 This is frozen-policy evaluation. There was no retraining, model selection or retuning. Seeds 101 through 124 identify 24 paired replications. Evaluation streams use the same seed-derived population and common draws for all policies within each comparison. The 60 episodes within a cell are repeated measurements. The 624 jobs contain 267,840 policy episodes including repetitions used for consistency checks. They are not 267,840 independent samples.
-Figures 2, 3 and 7 share the same nine static contexts, 300 active one-ms slots and 60 episodes. The additional variants use V04 weights. The other networks use V05 weights. Code/models supplies actor or Q-function arrays in float32. Dueling DDQN selects the highest feasible advantage, which has the same ranking as its Q-values. MaxWeight follows the original rule. DQNP-inspired and NA-ORL-inspired are dispatch-only adaptations under the shared simulator. The earlier model-based expected-gain Max-Weight diagnostic uses additional model information and remains separate from this nine-policy comparison.
+Figures 2, 3 and 7 share the same nine static contexts, 300 active one-ms slots and 60 episodes. Each learned policy uses its own frozen weights. Code/models supplies actor or Q-function arrays in float32. Dueling DDQN selects the highest feasible advantage, which has the same ranking as its Q-values. MaxWeight follows the original rule. DQNP-inspired and NA-ORL-inspired are dispatch-only adaptations under the shared simulator. The earlier model-based expected-gain Max-Weight diagnostic uses additional model information and remains separate from this nine-policy comparison.
 Figure 4 uses the same actor and three intents under admission pressure. Open permits rejection of unadmitted requests. Budget checks the projected blocking limit. Eligibility checks class, urgency and load. Full combines these and checks projected service success. Never disables rejection. Figures 4 and 6 introduce 350 follow-up slots without arrivals. The simulator restores the active random stream after each follow-up branch. Completion and deadline exposure are different metrics. Late completion does not undo exposure.
 Figure 5 uses the two submitted scenario sets. The profile changes after 150 decisions. The ten-step settling window uses the median of the last 30 post-switch values as reference. The 0.05 absolute tolerance and 10% relative criterion are implemented in viot_agentic_intent.py. Local violation uses cumulative counters. A policy's own settling time is descriptive.
 Figure 8 uses balanced intent. Rates scaled by 24/N approximately normalize offered demand. Class rounding, random device parameters and initial queues prevent exact equality of offered bits. The nominal and impaired 24-vehicle runs use identical seed, device, arrival and action streams. The impaired scenario alters the channel mean, spread and interference over the middle 35% of the episode. The original separate-stream channel check was replaced by this paired comparison. The nominal 24-vehicle reference repeats the static balanced nominal cell and contributes no additional independent observations.
@@ -59,6 +59,6 @@ Within each seed, average episodes and weight contexts equally. The CVaR95 estim
 
 The proposed method has the highest observed static completion, timely completion and throughput in the nine-policy benchmark; PPO-CMDP achieves the lowest average and upper-tail violation. The two literature-inspired dispatch policies are adaptations under the shared simulator, not exact reproductions of published numerical results. Component ablations do not establish isolated significant benefits. The full admission shield improves completion compared with open rejection in the specified same-checkpoint test, while a no-rejection rule gives better completion there. The synthetic evaluation does not establish real-world latency, universal superiority, or long-run queue stability.
 
-## Separate historical CPU timing experiment (Version 02)
+## CPU timing
 
-The revised manuscript's implementation-cost experiment is documented in [timing/README.md](timing/README.md). The [verified archive](timing/CAEE_Timing_Evidence_V02.zip) includes original decision-level timing data, historical sources and a summary verification script. It is distinct from the Version 08 service-outcome evaluation and uses the original five seeds.
+The [timing benchmark](timing/README.md) uses five seeds. It measures decision latency separately from the 24-seed service evaluation.
